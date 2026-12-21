@@ -663,6 +663,7 @@ SDL_RWops *SDL_RWFromFile(const char *file, const char *mode)
 SDL_RWops *SDL_RWFromFP(FILE * fp, SDL_bool autoclose)
 {
     SDL_RWops *rwops = NULL;
+
     rwops = SDL_AllocRW();
     if (rwops) {
         rwops->size = stdio_size;

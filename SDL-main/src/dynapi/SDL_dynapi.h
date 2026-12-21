@@ -69,6 +69,8 @@
 #define SDL_DYNAMIC_API 0 /* The N-Gage doesn't support dynamic linking either */
 #elif defined(__3DS__)
 #define SDL_DYNAMIC_API 0 /* devkitARM doesn't support dynamic linking */
+#elif defined(__MACOSX__)
+#define SDL_DYNAMIC_API 0
 #elif defined(__MACOSCLASSIC__)
 #define SDL_DYNAMIC_API 0
 #elif defined(__PALMOS__)

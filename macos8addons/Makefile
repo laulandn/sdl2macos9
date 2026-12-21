@@ -19,7 +19,7 @@ OBJS=$(subst .c,.o,$(wildcard *.c))
 
 
 all: $(OBJS)
-	$(AR) rcv lib$(LIBNAME).a $(OBJS)
+	$(AR) rcv lib$(LIBNAME).a *.o
 	$(RANLIB) lib$(LIBNAME).a
 	$(AR) rcv libInputSprocketLib.a MyInputSprocket.o
 	$(RANLIB) libInputSprocketLib.a

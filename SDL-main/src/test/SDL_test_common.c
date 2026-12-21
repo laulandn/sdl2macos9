@@ -76,6 +76,7 @@ SDLTest_CommonState *SDLTest_CommonCreateState(char **argv, Uint32 flags)
         SDL_OutOfMemory();
         return NULL;
     }
+
     /* Initialize some defaults */
     state->argv = argv;
     state->flags = flags;

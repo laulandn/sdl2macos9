@@ -13,8 +13,8 @@ datadir = ${datarootdir}
 
 CC      = gcc
 EXE	= 
-CFLAGS  = -g -O2 -D_THREAD_SAFE -I/opt/local/include -I/opt/local/include/SDL2 -DHAVE_OPENGL -DHAVE_WFORMAT -DHAVE_WFORMAT_OVERFLOW -DHAVE_WFORMAT_EXTRA_ARGS -DHAVE_SDL_TTF -g
-LIBS	=  -lSDL2_test -L/opt/local/lib -lSDL2
+CFLAGS  = -g -O2 -D_THREAD_SAFE -I../../include -I../../include/SDL2 -DHAVE_OPENGL -DHAVE_WFORMAT -DHAVE_WFORMAT_OVERFLOW -DHAVE_WFORMAT_EXTRA_ARGS -DHAVE_SDL_TTF -g
+LIBS	=  -L../.. -lSDL2_test -lSDL2
 
 TARGETS = \
 	checkkeys$(EXE) \

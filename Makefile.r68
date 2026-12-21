@@ -3,7 +3,10 @@ all:
 	make -C dummy_dir -f Makefile.r68
 	make -C macos8addons -f Makefile.r68
 	make -C SDL-main -f Makefile.r68
-	cp -rf */*.a SDL-main/include .
+	cp -f SDL-main/*.a .
+	mkdir include
+	mkdir include/SDL2
+	cp -rf SDL-main/include/* include/SDL2/.
 	
 clean:
 	make -C __debugbreak -f Makefile.r68 clean
